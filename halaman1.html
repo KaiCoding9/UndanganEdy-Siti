@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    background: url('foto/background1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-size: 16px;
+}
+
+/* SECTION */
+.section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* CARD */
+.overlay {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+/* FONT */
+.judul {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+}
+
+.isi {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    margin-top: 10px;
+    color: #333;
+}
+
+.nama {
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px;
+    color: #b08968;
+    margin-top: 10px;
+}
+
+.nama-orangtua {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    color: #333;
+}
+
+/* COUNTDOWN */
+.countdown-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.time {
+    background: #fff;
+    padding: 8px;
+    border-radius: 10px;
+    width: 60px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.time span {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #d4a373;
+}
+
+.time p {
+    margin: 0;
+    font-size: 11px;
+}
+
+/* BUTTON */
+.btn {
+    margin-top: 15px;
+    padding: 10px;
+    background: #d4a373;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* ALBUM */
+.album {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.album img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* FORM */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .judul { font-size: 30px; }
+    .nama { font-size: 24px; }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="musik" loop>
+    <source src="musik/music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<section class="section" id="page1">
+<div class="overlay">
+<div class="judul">Undangan Pernikahan</div>
+
+<div class="isi">
+Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa,  
+kami bermaksud menyelenggarakan acara pernikahan putra-putri kami.
+</div>
+
+<div class="nama">Edy Sujana</div>
+<div class="nama">&</div>
+<div class="nama">Siti Salbiah</div>
+
+<a href="#page2"><button class="btn">Lanjut ↓</button></a>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="section" id="page2">
+<div class="overlay">
+<div class="judul">Keluarga Mempelai</div>
+
+<div class="isi">Edy Sujana Putra dari:</div>
+<div class="nama-orangtua">Bapak Asnawi (Alm) & Ibu Fatimah (Alm)</div>
+
+<img src="foto/burung merpati.png" width="200">
+
+<div class="isi">Siti Salbiah Putri dari:</div>
+<div class="nama-orangtua">Bapak Sirajudin & Ibu Nurul Faridah</div>
+
+<a href="#page3"><button class="btn">Lanjut ↓</button></a>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="section" id="page3">
+<div class="overlay">
+<div class="judul">Waktu & Lokasi</div>
+
+<div class="isi"><b>Akad Nikah</b></div>
+<div class="nama-orangtua">Minggu, 10 Mei 2026</div>
+<div class="nama-orangtua">Pukul 10:00 WIB</div>
+
+<div class="countdown-box">
+<div class="time"><span id="hari">0</span><p>Hari</p></div>
+<div class="time"><span id="jam">0</span><p>Jam</p></div>
+<div class="time"><span id="menit">0</span><p>Menit</p></div>
+<div class="time"><span id="detik">0</span><p>Detik</p></div>
+</div>
+
+<div class="isi"><b>Lokasi Acara</b></div>
+<div class="nama-orangtua">
+Pemakuan Laut RT 01<br>
+Kecamatan Sungai Tabuk<br>
+Kabupaten Banjar
+</div>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3983.156291933315!2d114.69777779999998!3d-3.3114999999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zM8KwMTgnNDEuNCJTIDExNMKwNDEnNTIuMCJF!5e0!3m2!1sid!2sid!4v1777634900749!5m2!1sid!2sid" width="300" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+<a href="#page4"><button class="btn">Album ↓</button></a>
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="section" id="page4">
+<div class="overlay">
+<div class="judul">Album Kenangan</div>
+
+<div class="album">
+<img src="foto/foto1.jpeg">
+<img src="foto/foto2.jpeg">
+<img src="foto/foto3.jpeg">
+<img src="foto/foto4.jpeg">
+</div>
+
+<a href="#page5"><button class="btn">Selanjutnya ↓</button></a>
+</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="section" id="page5">
+<div class="overlay">
+<div class="judul">Doa & Donasi</div>
+
+<div class="isi">Kehadiran dan doa restu Anda merupakan hadiah terindah bagi kami.</div>
+
+<div class="isi"><b>Transfer BCA</b></div>
+<div class="nama-orangtua">0512309036</div>
+<div class="nama-orangtua">a.n Edy Sujana</div>
+
+<button class="btn" onclick="copyRek()">Salin Rekening</button>
+
+<hr>
+
+<div class="judul" style="font-size:24px;">Titip Pesan</div>
+
+<input id="nama" placeholder="Nama">
+<textarea id="pesan" placeholder="Ucapan..."></textarea>
+<button class="btn" onclick="kirimPesan()">Kirim</button>
+
+<div id="daftarPesan"></div>
+
+<hr>
+
+<div class="isi">
+Merupakan suatu kehormatan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.
+</div>
+
+<div class="isi">
+Atas kehadirannya kami ucapkan terima kasih.
+</div>
+
+<div class="nama">Edy & Siti</div>
+
+<div class="isi">Wassalamu’alaikum Warahmatullahi Wabarakatuh</div>
+
+<a href="#page1"><button class="btn">Kembali ↑</button></a>
+</div>
+</section>
+
+<script>
+// musik
+document.addEventListener("click",()=>{
+document.getElementById("musik").play().catch(()=>{});
+},{once:true});
+
+// countdown
+const target=new Date("May 10, 2026 10:00:00").getTime();
+setInterval(()=>{
+let now=new Date().getTime();
+let s=target-now;
+if(s<=0)return;
+hari.innerHTML=Math.floor(s/86400000);
+jam.innerHTML=Math.floor((s/3600000)%24);
+menit.innerHTML=Math.floor((s/60000)%60);
+detik.innerHTML=Math.floor((s/1000)%60);
+},1000);
+
+// copy
+function copyRek(){
+navigator.clipboard.writeText("0512309036");
+alert("Rekening disalin");
+}
+
+// pesan
+function kirimPesan(){
+let n=nama.value,p=pesan.value;
+if(!n||!p)return alert("Isi dulu");
+let d=JSON.parse(localStorage.getItem("tamu"))||[];
+d.push({n,p});
+localStorage.setItem("tamu",JSON.stringify(d));
+nama.value="";pesan.value="";
+tampil();
+}
+function tampil(){
+let d=JSON.parse(localStorage.getItem("tamu"))||[];
+daftarPesan.innerHTML="";
+d.reverse().forEach(x=>{
+daftarPesan.innerHTML+=`<div style="background:#fff;margin:10px 0;padding:10px;border-radius:10px;"><b>${x.n}</b><br>${x.p}</div>`;
+});
+}
+tampil();
+</script>
+
+</body>
+</html>
